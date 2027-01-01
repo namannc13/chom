@@ -15,8 +15,8 @@ function Project({
   year,
 }: {
   name: string;
-  github: string;
-  githubLink: string;
+  github: string | undefined;
+  githubLink: string | undefined;
   deployment: string | undefined;
   deployedLink: string | undefined;
   description: { text: string; highlight?: boolean }[][];
@@ -37,7 +37,9 @@ function Project({
       {deployment && deployedLink && (
         <OuterLink to={deployedLink}>{deployment}</OuterLink>
       )}
-      <OuterLink to={githubLink}>{github}</OuterLink>
+      {github && githubLink && (
+        <OuterLink to={githubLink}>{github}</OuterLink>
+      )}
       <div className="flex flex-wrap gap-2 pt-2 pb-1">
         {technologies.map((technology) => (
           <Badge key={technology.id} id={technology.id}>

@@ -2,8 +2,8 @@ export const projects = [
   {
     id: 1,
     name: "Daydrop",
-    github: "github.com/namannc13/daydrop",
-    githubLink: "https://github.com/namannc13/daydrop",
+    github: undefined,
+    githubLink: undefined,
     deployment: "daydrop.vercel.app",
     deployedLink: "https://daydrop.vercel.app/",
     description: [
