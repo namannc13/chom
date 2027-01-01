@@ -2,8 +2,8 @@ export const projects = [
   {
     id: 1,
     name: "Daydrop",
-    github: undefined,
-    githubLink: undefined,
+    github: "github.com/namannc13/daydrop",
+    githubLink: "https://github.com/namannc13/daydrop",
     deployment: undefined,
     deployedLink: undefined,
     description: [
