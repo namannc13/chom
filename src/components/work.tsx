@@ -23,13 +23,15 @@ function Work({
         <Para className="!leading-normal">{duration}</Para>
       </div>
       <Para className="!leading-normal text-sm">{name}</Para>
-      <div className="flex flex-wrap gap-2 pt-1 pb-2">
-        {technologies.map((technology) => (
-          <Badge key={technology.id} id={technology.id}>
-            {technology.name}
-          </Badge>
-        ))}
-      </div>
+      {technologies.length > 0 && (
+        <div className="flex flex-wrap gap-2 pt-1 pb-2">
+          {technologies.map((technology) => (
+            <Badge key={technology.id} id={technology.id}>
+              {technology.name}
+            </Badge>
+          ))}
+        </div>
+      )}
       {description.map((item, index) => (
         <Para className=" flex gap-2" key={index}>
           <i className="hgi hgi-stroke hgi-arrow-right-01 "></i>
