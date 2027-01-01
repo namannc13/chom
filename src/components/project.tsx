@@ -28,11 +28,11 @@ function Project({
 }) {
   return (
     <div className="flex flex-col gap-2 sm:border sm:p-4 sm:rounded sm:hover:border-accent-foreground hover:cursor-pointer group">
-      <div className="flex justify-between items-center">
+      <div className="flex justify-between items-center gap-2">
         <Heading className="text-xl group-hover:text-accent-foreground">
           {name}
         </Heading>
-        <Para className="!leading-normal">{year}</Para>
+        <Para className="!leading-normal whitespace-nowrap">{year}</Para>
       </div>
       {deployment && deployedLink && (
         <OuterLink to={deployedLink}>{deployment}</OuterLink>
