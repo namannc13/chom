@@ -68,19 +68,19 @@ export const projects = [
     description: [
       [
         {
-          text: "Built an LMS with Redux Toolkit for efficient state management, reducing re-renders and improving performance",
+          text: "Built a full-stack LMS with separate admin, instructor and learner roles, secured with JWT authentication, bcryptjs password hashing and protected routes",
           highlight: true,
         },
       ],
       [
         {
-          text: "Implemented authentication and role-based access control using bcryptjs and JWT, enhancing security",
+          text: "Implemented course creation, enrolment, tagging, video lessons and progress tracking",
           highlight: true,
         },
       ],
       [
         {
-          text: "Integrated iframe-based video playback for seamless streaming",
+          text: "Managed persisted application state using Redux Toolkit",
           highlight: true,
         },
       ],
@@ -123,7 +123,7 @@ export const projects = [
   },
   {
     id: 3,
-    name: "Live Certificate Producer & Mailer",
+    name: "Certificate Generator & Mailer",
     github: "github.com/namannc13/excel_to_json",
     githubLink: "https://github.com/namannc13/excel_to_json",
     deployment: undefined,
@@ -131,19 +131,19 @@ export const projects = [
     description: [
       [
         {
-          text: "Built a Certification Generator and Mailer system to automate certificate creation and delivery, streamlining the entire process.",
+          text: "Built REST APIs that read contributor data from Excel, store it in MongoDB and email each person a personalised HTML certificate",
           highlight: true,
         },
       ],
       [
         {
-          text: "Integrated XLSX and EJS for Excel uploads and HTML rendering, cutting manual data entry time by 50%.",
+          text: "Cut manual data entry time by 50% by reading contributor details directly from uploaded Excel files",
           highlight: true,
         },
       ],
       [
         {
-          text: "Automated email generation and certificate creation using Nodemailer and api2pdf, boosting dispatch speed by 60% and ensuring error-free delivery.",
+          text: "Boosted dispatch speed by 60% by automating certificate creation and email delivery with Nodemailer",
           highlight: true,
         },
       ],

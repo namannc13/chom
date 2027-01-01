@@ -77,7 +77,7 @@ function Footer() {
         Made with <i className="hgi hgi-stroke hgi-heart-remove"></i> by Naman
       </p>
       <div className="flex gap-2 items-center text-muted-foreground justify-center text-sm">
-        2025
+        {new Date().getFullYear()}
       </div>
     </footer>
   );

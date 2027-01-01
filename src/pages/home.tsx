@@ -9,6 +9,7 @@ import Section from "@/components/section";
 import { InView } from "@/components/ui/in_view";
 import { TextScramble } from "@/components/ui/text_scramble";
 import Work from "@/components/work";
+import { education } from "@/data/education";
 import { projects } from "@/data/projects";
 import { skills } from "@/data/skills";
 import { work } from "@/data/work";
@@ -33,7 +34,7 @@ function TopSection() {
         </Heading>
         <div className="flex flex-col md:flex-row justify-between gap-2">
           <Heading className="text-muted-foreground" variant="faded">
-            Full Stack Developer / Software Developer
+            Data Engineer / Full Stack Developer
           </Heading>
           <Heading
             className="text-muted-foreground flex items-center gap-2"
@@ -45,16 +46,22 @@ function TopSection() {
         </div>
       </div>
       <Para>
-        Full Stack Developer who loves turning coffee into clean code solutions.
-        I'm currently working as a{" "}
+        Data Engineer and Full Stack Developer who loves turning coffee into
+        clean code solutions. I'm currently working as a{" "}
         <Highlight>Data Management Specialist</Highlight> at{" "}
         <OuterLink
           to="https://www.acies.consulting/"
           className="text-primary hover:text-accent-foreground"
           inline
         >
-          Acies LLP
+          Acies
         </OuterLink>
+        , leading an ETL team and building{" "}
+        <Highlight>Python, Pandas and Polars pipelines</Highlight> that process
+        financial services data for 20+ clients across India, the UAE, Kuwait,
+        Jordan and Fiji. Before this, I built an inventory management system
+        with <Highlight>React, Node.js and PostgreSQL</Highlight> at AgNext
+        Technologies.
       </Para>
     </motion.div>
   );
@@ -129,6 +136,29 @@ function Home() {
           }}
           transition={{ duration: 0.4 }}
         >
+          <Section header="Education">
+            <div className="flex flex-col gap-8 sm:gap-4">
+              {education.map((item) => (
+                <Work
+                  key={item.id}
+                  name={item.name}
+                  company={item.company}
+                  duration={item.duration}
+                  description={item.description}
+                  technologies={item.technologies}
+                />
+              ))}
+            </div>
+          </Section>
+        </InView>
+
+        <InView
+          variants={{
+            hidden: { opacity: 0, y: 20 },
+            visible: { opacity: 1, y: 0 },
+          }}
+          transition={{ duration: 0.4 }}
+        >
           <Section header="Me">
             <div className="flex flex-col gap-4 sm:border sm:p-4 sm:rounded sm:hover:border-accent-foreground sm:hover:cursor-pointer">
               <Para>
@@ -188,6 +218,13 @@ function Home() {
                   inline
                 >
                   GitHub
+                </OuterLink>
+                <OuterLink
+                  to="https://leetcode.com/u/chomchom13"
+                  className="text-primary hover:text-accent-foreground"
+                  inline
+                >
+                  LeetCode
                 </OuterLink>
               </div>
             </div>
